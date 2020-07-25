@@ -12,7 +12,7 @@ java工程师的发展方向总结，大致有两个方向：
 
 # 工具箱
 
-## 搜索引擎
+## NoSQL数据库
 
 [ElasticSearch](https://www.elastic.co/cn/) - 7.8.0
 
