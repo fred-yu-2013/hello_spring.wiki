@@ -53,3 +53,4 @@
 ## Mac OS: brew
 ## 开发工具：idea intellij, spring tool 4, visual studio code, eclipse
 ## 阿里云：ECS | Elastic Compute Service，RDS | Relational Database Service，ES | ElasticSearch，OSS | Object Storage Service | 云存储，CDN ｜ Content Delivery Network ｜ 内容分发网络
+## Git仓库：github, gitlab, 阿里云code, 码云&Gitee, coding.net, 京东&code.jd.com
